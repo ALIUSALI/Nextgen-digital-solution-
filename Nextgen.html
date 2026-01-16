@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nextgen Digital Solution | ROI-Focused Web Design &amp; SEO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style type="text/css" id="dcoder_stylesheet">:root {
+    --primary: #0a192f;
+    --accent: #64ffda;
+    --text-light: #ccd6f6;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+body { background-color: var(--primary); color: var(--text-light); line-height: 1.6; }
+
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+
+/* Navigation */
+nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: rgba(10, 25, 47, 0.9); position: sticky; top: 0; z-index: 1000; }
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--white); }
+.logo span { color: var(--accent); }
+.nav-links { list-style: none; display: flex; align-items: center; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { text-decoration: none; color: var(--text-light); transition: 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+
+/* Hero Section */
+.hero { height: 80vh; display: flex; align-items: center; text-align: center; background: linear-gradient(rgba(10,25,47,0.8), rgba(10,25,47,0.8)), url('hero-bg.jpg'); /* ADD HERO PHOTO HERE */ background-size: cover; }
+.hero h1 { font-size: 3.5rem; color: var(--white); margin-bottom: 20px; }
+.highlight { color: var(--accent); }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 700px; margin-inline: auto; }
+
+/* Buttons */
+.btn-main { background: var(--accent); color: var(--primary); padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; border: none; cursor: pointer; }
+.btn-whatsapp { background: #25d366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; margin-left: 10px; font-weight: bold; }
+
+/* Services */
+.services { padding: 80px 0; background: #112240; }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+.service-card { background: var(--primary); padding: 40px; border-radius: 10px; transition: 0.3s; border: 1px solid transparent; }
+.service-card:hover { border-color: var(--accent); transform: translateY(-10px); }
+.service-card i { font-size: 2.5rem; color: var(--accent); margin-bottom: 20px; }
+
+/* Contact Form */
+.contact { padding: 80px 0; }
+.contact-box { background: #112240; padding: 40px; border-radius: 10px; max-width: 600px; margin: auto; }
+form input, form select { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: none; background: var(--primary); color: white; }
+
+/* Footer */
+footer { padding: 40px 0; text-align: center; border-top: 1px solid #233554; }
+.social-links { margin-top: 20px; font-size: 1.5rem; }
+.social-links a { color: var(--text-light); margin: 0 15px; transition: 0.3s; }
+.social-links a:hover { color: var(--accent); }
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .hero-btns a { display: block; margin: 10px 0; }
+}
+</style></head>
+<body>
+
+    <nav>
+        <div class="logo">Nextgen<span>Digital</span></div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="btn-small">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>We Build Websites That <span class="highlight">Pay for Themselves.</span></h1>
+            <p>Nextgen Digital Solution turns your online presence into a 24/7 lead-generation machine with high-performance design and aggressive SEO.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn-main">Book Your Strategy Session</a>
+                <a href="https://wa.me/254785814973" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Growth Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Conversion Web Design</h3>
+                    <p>Websites designed to turn visitors into paying customers with lightning-fast load times.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Revenue-Focused SEO</h3>
+                    <p>We rank you for the keywords that actually drive sales, not just vanity traffic.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Digital Strategy</h3>
+                    <p>A complete roadmap to dominate your local market and outpace your competitors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Ready to Scale?</h2>
+                <p>Fill out the form below and we'll analyze your site for free.</p>
+                <form id="leadForm">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Business Email" required>
+                    <input type="url" placeholder="Current Website URL (https://...)" required>
+                    <select required>
+                        <option value="" disabled selected>Monthly Budget Range</option>
+                        <option value="50k-100k">Ksh 50,000 - 100,000</option>
+                        <option value="100k-250k">Ksh 100,000 - 250,000</option>
+                        <option value="250k+">Ksh 250,000+</option>
+                    </select>
+                    <button type="submit" class="btn-main">Send My Strategy Audit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Nextgen Digital Solution. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+<script type="text/javascript" id="dcoder_script">// Smooth Scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Form Submission Handling
+document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Simple visual feedback
+    const btn = this.querySelector('button');
+    btn.innerText = "Analyzing your site...";
+    btn.style.background = "#ccc";
+    
+    setTimeout(() => {
+        alert("Thank you! Our lead strategist will contact you within 4 hours with your audit.");
+        this.reset();
+        btn.innerText = "Send My Strategy Audit";
+        btn.style.background = "#64ffda";
+    }, 2000);
+});
+</script></body></html>
